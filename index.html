@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Research Portfolio of Rinku Sadh, PhD Student at IIT Jodhpur specializing in Medical Image Synthesis, Generative Adversarial Networks (GANs), and Deep Learning.">
+    <meta name="author" content="Rinku Sadh">
+    <meta name="keywords" content="Rinku Sadh, IIT Jodhpur, MedISA Lab, CAC-GAN, Medical Image Synthesis, Deep Learning, MRI Synthesis, AI Researcher">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Rinku Sadh | PhD Researcher in Medical Image AI">
+    <meta property="og:description" content="Explore CAC-GAN and other generative deep learning research for high-fidelity medical image synthesis at IIT Jodhpur.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://github.com/RINKUSADH">
+
+    <title>Rinku Sadh | PhD Researcher in Medical Image AI & Deep Learning</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Boxicons for icons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Navigation Header -->
+    <header id="site-header">
+        <div class="container navbar-container">
+            <a href="#" class="logo-brand">
+                <span class="neon-text">Rinku</span>Sadh
+            </a>
+            
+            <nav id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#research" class="nav-link">Research</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-controls">
+                <button id="theme-toggle" aria-label="Toggle dark/light theme" class="control-btn">
+                    <i class="bx bx-sun theme-icon-light"></i>
+                    <i class="bx bx-moon theme-icon-dark"></i>
+                </button>
+                <button id="mobile-menu-btn" aria-label="Open mobile menu" class="control-btn mobile-only">
+                    <i class="bx bx-menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero / Showcase Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg-overlay" style="background-image: url('assets/lab_banner.png');"></div>
+            <div class="container hero-content">
+                <div class="hero-tag-container">
+                    <img src="assets/medisa_logo.png" alt="MedISA Lab Logo" class="hero-logo-img">
+                    <span class="hero-tag">MedISA Lab • IIT Jodhpur</span>
+                </div>
+                <h1 class="hero-title">Pioneering <span class="neon-text-gradient">Medical Image Synthesis</span> through AI</h1>
+                <p class="hero-description">
+                    I design deep generative architectures to translate multi-contrast MRI scans, aiming to drastically reduce scan times, patient discomfort, and medical imaging costs.
+                </p>
+                <div class="hero-actions">
+                    <a href="#research" class="btn btn-primary">Explore My Research</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-scroll-indicator">
+                <span class="scroll-mouse"><span class="mouse-wheel"></span></span>
+                <span class="scroll-text">Scroll Down</span>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-visual">
+                        <div class="avatar-container">
+                            <img src="assets/rinku_sadh.jpg" alt="Rinku Sadh" class="profile-avatar">
+                            <div class="glow-ring"></div>
+                        </div>
+                    </div>
+                    <div class="about-text">
+                        <h3 class="about-greeting">Hi, I'm Rinku Sadh</h3>
+                        <p class="about-paragraph">
+                            I am currently a <strong>PhD Student</strong> at the <strong>Indian Institute of Technology (IIT) Jodhpur</strong> in the Department of Computer Science & Engineering. I conduct my research within the <a href="https://medisa-lab.github.io/" target="_blank" rel="noopener" class="highlight-link">Medical Image Synthesis and Analysis (MedISA) Lab</a>, under the guidance of <strong>Dr. Angshuman Paul</strong>.
+                        </p>
+                        <p class="about-paragraph">
+                            My primary research lies at the intersection of <strong>Deep Learning, Computer Vision, and Medical Diagnostics</strong>. Specifically, I am driven by the potential of Generative Adversarial Networks (GANs) and neural translation models to synthesise high-fidelity missing MRI sequences (such as FLAIR, T2, or Contrast-enhanced scans) from a single baseline scan. This work addresses crucial challenges like patient alignment, scanning costs, and acquisition times in clinical workflows.
+                        </p>
+                        <div class="about-badges-row">
+                            <div class="affiliation-badge">
+                                <i class="bx bxs-graduation badge-icon"></i>
+                                <div>
+                                    <h4>PhD Scholar</h4>
+                                    <p>CSE, IIT Jodhpur</p>
+                                </div>
+                            </div>
+                            <div class="affiliation-badge">
+                                <img src="assets/medisa_logo.png" alt="MedISA Lab Logo" class="badge-logo-img">
+                                <div>
+                                    <h4>MedISA Lab</h4>
+                                    <p>Research Fellow</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Research & Publications Section -->
+        <section id="research" class="section-padding alt-bg">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Research & Publications</h2>
+                    <div class="section-underline"></div>
+                    <p class="section-subtitle">Academic papers and core deep learning projects in clinical imaging</p>
+                </div>
+
+                <!-- Publications List Grid -->
+                <div class="publications-grid" id="publications-container">
+                    
+                    <!-- Featured Publication: CAC-GAN -->
+                    <article class="pub-card featured" data-categories="mri gan">
+                        <div class="pub-card-visual white-bg">
+                            <img src="assets/simple_mri_diagram.png" alt="CAC-GAN Synthesis Flowchart" class="pub-visual-img">
+                            <span class="card-badge">Featured Paper</span>
+                        </div>
+                        <div class="pub-card-content">
+                            <div class="pub-meta">
+                                <span class="pub-venue"><i class="bx bx-award"></i> IEEE ISBI 2026</span>
+                                <span class="pub-type">Conference Paper</span>
+                            </div>
+                            <h3 class="pub-title">
+                                <a href="https://github.com/RINKUSADH/CAC-GAN" target="_blank" rel="noopener">CAC-GAN: High-Fidelity Synthesis of MRI Sequences using Contrast-Aware CycleGAN</a>
+                            </h3>
+                            <p class="pub-authors"><strong>Rinku Sadh</strong>, Prabhat Ranjan, Angshuman Paul</p>
+                            <p class="pub-description">
+                                Synthetic MRI sequence generation can help bypass long diagnostic sessions, but standard CycleGAN translations introduce severe blurriness and structural drift. We introduce Contrast-Aware CycleGAN (CAC-GAN) utilizing Single Cycle Consistency Loss, Feature Matching, and Contrast intensity alignment to preserve multi-modal details across 1.5T and 3T scans.
+                            </p>
+                            <div class="pub-highlights">
+                                <span><i class="bx bx-check-circle"></i> Single Cycle Consistency Loss (SCCL)</span>
+                                <span><i class="bx bx-check-circle"></i> Multi-field strength translation (1.5T ↔ 3T)</span>
+                                <span><i class="bx bx-check-circle"></i> Superior Structural Fidelity & contrast distribution</span>
+                            </div>
+                            <div class="pub-links">
+                                <a href="https://github.com/RINKUSADH/CAC-GAN" target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                                    <i class="bx bxl-github"></i> View Code Repository
+                                </a>
+                                <a href="https://arxiv.org/" target="_blank" rel="noopener" class="btn btn-sm btn-text">
+                                    <i class="bx bx-file-blank"></i> Read Paper (arXiv)
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills & Tech Stack Section -->
+        <section id="skills" class="section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Technical Expertise</h2>
+                    <div class="section-underline"></div>
+                    <p class="section-subtitle">Deep learning tools, medical libraries, and languages utilized daily</p>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Deep Learning & Computer Vision -->
+                    <div class="skill-category-card">
+                        <div class="card-icon-header purple-glow">
+                            <i class="bx bx-brain"></i>
+                        </div>
+                        <h3>Deep Learning & CV</h3>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">PyTorch & Lightning</span> <span class="skill-level">Expert</span></li>
+                            <li><span class="skill-name">Generative Adversarial Nets (GANs)</span> <span class="skill-level">Expert</span></li>
+                            <li><span class="skill-name">CycleGAN / Pix2Pix Models</span> <span class="skill-level">Expert</span></li>
+                            <li><span class="skill-name">Diffusion / Latent Models</span> <span class="skill-level">Intermediate</span></li>
+                            <li><span class="skill-name">Image-to-Image Translation</span> <span class="skill-level">Expert</span></li>
+                            <li><span class="skill-name">Segmentation (U-Net, SegNet)</span> <span class="skill-level">Advanced</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Medical Image Computing -->
+                    <div class="skill-category-card">
+                        <div class="card-icon-header teal-glow">
+                            <i class="bx bx-dna"></i>
+                        </div>
+                        <h3>Medical Computing</h3>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">SimpleITK & Nibabel</span> <span class="skill-level">Advanced</span></li>
+                            <li><span class="skill-name">H5py / RAW MRI Formats</span> <span class="skill-level">Advanced</span></li>
+                            <li><span class="skill-name">DICOM Processing</span> <span class="skill-level">Advanced</span></li>
+                            <li><span class="skill-name">ITK-SNAP Visualization</span> <span class="skill-level">Advanced</span></li>
+                            <li><span class="skill-name">Contrast Calibration</span> <span class="skill-level">Advanced</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- General & Infrastructure -->
+                    <div class="skill-category-card">
+                        <div class="card-icon-header blue-glow">
+                            <i class="bx bx-server"></i>
+                        </div>
+                        <h3>Infrastructure & Langs</h3>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">Python (SciPy, NumPy, Pandas)</span> <span class="skill-level">Expert</span></li>
+                            <li><span class="skill-name">Git & Collaborative Workflow</span> <span class="skill-level">Advanced</span></li>
+                            <li><span class="skill-name">Linux / Slurm GPU Clusters</span> <span class="skill-level">Advanced</span></li>
+                            <li><span class="skill-name">C++ & MATLAB</span> <span class="skill-level">Intermediate</span></li>
+                            <li><span class="skill-name">Bash Scripting</span> <span class="skill-level">Advanced</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding alt-bg">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-underline"></div>
+                    <p class="section-subtitle">Let's discuss medical image translation, collaborations, or deep learning research</p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Details Card -->
+                    <div class="contact-details-card">
+                        <h3>Contact Information</h3>
+                        <p class="contact-card-desc">Feel free to reach out via email or connect with me on professional research networks.</p>
+                        
+                        <div class="info-links-list">
+                            <div class="info-item">
+                                <i class="bx bx-envelope info-icon"></i>
+                                <div>
+                                    <h4>Email Address</h4>
+                                    <p><a href="mailto:d24csa005@iitj.ac.in" class="highlight-link">d24csa005@iitj.ac.in</a></p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="bx bx-map info-icon"></i>
+                                <div>
+                                    <h4>Office & Lab</h4>
+                                    <p>MedISA Lab, CSE Department<br>IIT Jodhpur, Karwar, Rajasthan, India</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links-container">
+                            <a href="https://www.linkedin.com/in/rinku-sadh/" target="_blank" rel="noopener" class="social-link-icon" aria-label="LinkedIn Profile">
+                                <i class="bx bxl-linkedin"></i>
+                            </a>
+                            <a href="https://github.com/RINKUSADH" target="_blank" rel="noopener" class="social-link-icon" aria-label="GitHub Profile">
+                                <i class="bx bxl-github"></i>
+                            </a>
+                            <a href="https://www.researchgate.net/" target="_blank" rel="noopener" class="social-link-icon" aria-label="ResearchGate Profile">
+                                <i class="bx bxl-google"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Message Form -->
+                    <form id="contact-form" class="contact-form-glass">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-name">Full Name</label>
+                                <input type="text" id="form-name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Email Address</label>
+                                <input type="email" id="form-email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-subject">Subject</label>
+                            <input type="text" id="form-subject" placeholder="Collaboration Inquiry" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Message</label>
+                            <textarea id="form-message" rows="5" placeholder="Write your message here..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span id="btn-text">Send Message</span>
+                            <i class="bx bx-send"></i>
+                        </button>
+                        <div id="form-status-msg"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="site-footer">
+        <div class="container footer-content text-center">
+            <p>&copy; 2026 Rinku Sadh. All Rights Reserved.</p>
+            <p class="footer-subtext">Designed & developed with ❤️ for medical image computing</p>
+        </div>
+    </footer>
+
+    <!-- Core Script -->
+    <script src="app.js"></script>
+</body>
+</html>
